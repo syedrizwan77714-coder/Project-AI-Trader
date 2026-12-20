@@ -3,10 +3,10 @@ android {
     namespace 'com.projectaitrader.app'
     compileSdk 35
     defaultConfig {
-        applicationId 'com.projectaitrader.app.v2'
+        applicationId 'com.projectaitrader.app.v21'
         minSdk 23
         targetSdk 35
-        versionCode 2
+        versionCode 1
         versionName '2.1'
     }
 }
